@@ -1,0 +1,558 @@
+{
+  "mode": "experiment",
+  "model": "gemma3:4b",
+  "model_digest": "68ceab7e468a31c988b44d5a4984a0e21f58c4f7158c6ce29c1804babac38df7",
+  "ollama_version": "0.40.23",
+  "model_details": {
+    "parent_model": "dhiltgen/gemma3:4b-it-q4_K_M-llamacpp",
+    "format": "gguf",
+    "family": "gemma3",
+    "families": [
+      "gemma3",
+      "clip"
+    ],
+    "parameter_size": "3.9B",
+    "quantization_level": "Q4_K_M",
+    "context_length": 131072,
+    "embedding_length": 2560,
+    "runner": "llamacpp"
+  },
+  "options": {
+    "temperature": 0.7,
+    "top_p": 0.9,
+    "top_k": 40,
+    "repeat_penalty": 1.1,
+    "num_ctx": 8192,
+    "num_predict": 1400,
+    "seed": -1
+  },
+  "repeats": 5,
+  "order_seed": 2025,
+  "plan": [
+    {
+      "id": "Q2_R1_01",
+      "question_id": "Q2",
+      "role_id": "R1",
+      "repeat": 1,
+      "prompt_sha256": "1ec2b0d840f9c83551b818fe52f8a0af565490e566702f719e22cbb5aec8800b"
+    },
+    {
+      "id": "Q3_R0_04",
+      "question_id": "Q3",
+      "role_id": "R0",
+      "repeat": 4,
+      "prompt_sha256": "bfd9bc35cd1e994ab6bfd2a114e63188128292004c07d4bc5177536aee60a842"
+    },
+    {
+      "id": "Q2_R3_04",
+      "question_id": "Q2",
+      "role_id": "R3",
+      "repeat": 4,
+      "prompt_sha256": "88e21bb6779336140f7eed5445f4e53dc0b25e801364804bffc209018f6cb299"
+    },
+    {
+      "id": "Q2_R3_02",
+      "question_id": "Q2",
+      "role_id": "R3",
+      "repeat": 2,
+      "prompt_sha256": "88e21bb6779336140f7eed5445f4e53dc0b25e801364804bffc209018f6cb299"
+    },
+    {
+      "id": "Q3_R2_04",
+      "question_id": "Q3",
+      "role_id": "R2",
+      "repeat": 4,
+      "prompt_sha256": "3be158c1f0f3a7277f9d072785e94485be5af8b5af65b1ee8da5c820cd6dc775"
+    },
+    {
+      "id": "Q2_R0_04",
+      "question_id": "Q2",
+      "role_id": "R0",
+      "repeat": 4,
+      "prompt_sha256": "698b4e373ab221e59692cdb58b354d69467f12477078adab1eacbaf7a5cdfbbc"
+    },
+    {
+      "id": "Q1_R4_01",
+      "question_id": "Q1",
+      "role_id": "R4",
+      "repeat": 1,
+      "prompt_sha256": "6c759753516ad5e910833167cd136a8a2d510ff9e2c733fa4b9747325343bb61"
+    },
+    {
+      "id": "Q1_R3_05",
+      "question_id": "Q1",
+      "role_id": "R3",
+      "repeat": 5,
+      "prompt_sha256": "226d3b3d4a8d49ea8f6f3d2ef63a372efdabddc0ee01cb19e29505ad1fba61aa"
+    },
+    {
+      "id": "Q3_R3_05",
+      "question_id": "Q3",
+      "role_id": "R3",
+      "repeat": 5,
+      "prompt_sha256": "54ee1f8f0e3944b77158da2321b7b669190a7217b7c9c22398e871c131e9c341"
+    },
+    {
+      "id": "Q3_R0_01",
+      "question_id": "Q3",
+      "role_id": "R0",
+      "repeat": 1,
+      "prompt_sha256": "bfd9bc35cd1e994ab6bfd2a114e63188128292004c07d4bc5177536aee60a842"
+    },
+    {
+      "id": "Q1_R1_05",
+      "question_id": "Q1",
+      "role_id": "R1",
+      "repeat": 5,
+      "prompt_sha256": "2cb35b979d053b8bac809c5e5b64b9a026595cf93ac57da713de816e52a0a7cf"
+    },
+    {
+      "id": "Q2_R2_02",
+      "question_id": "Q2",
+      "role_id": "R2",
+      "repeat": 2,
+      "prompt_sha256": "72e86c149511fdd79e438317374ea40e3b3c293f8ce194492726889696dcf360"
+    },
+    {
+      "id": "Q2_R2_04",
+      "question_id": "Q2",
+      "role_id": "R2",
+      "repeat": 4,
+      "prompt_sha256": "72e86c149511fdd79e438317374ea40e3b3c293f8ce194492726889696dcf360"
+    },
+    {
+      "id": "Q3_R1_01",
+      "question_id": "Q3",
+      "role_id": "R1",
+      "repeat": 1,
+      "prompt_sha256": "d1881111ad74cf20ba91d02f058f141eb066413802bca5d730a0c59ed8786063"
+    },
+    {
+      "id": "Q3_R1_02",
+      "question_id": "Q3",
+      "role_id": "R1",
+      "repeat": 2,
+      "prompt_sha256": "d1881111ad74cf20ba91d02f058f141eb066413802bca5d730a0c59ed8786063"
+    },
+    {
+      "id": "Q2_R0_03",
+      "question_id": "Q2",
+      "role_id": "R0",
+      "repeat": 3,
+      "prompt_sha256": "698b4e373ab221e59692cdb58b354d69467f12477078adab1eacbaf7a5cdfbbc"
+    },
+    {
+      "id": "Q1_R4_02",
+      "question_id": "Q1",
+      "role_id": "R4",
+      "repeat": 2,
+      "prompt_sha256": "6c759753516ad5e910833167cd136a8a2d510ff9e2c733fa4b9747325343bb61"
+    },
+    {
+      "id": "Q1_R3_02",
+      "question_id": "Q1",
+      "role_id": "R3",
+      "repeat": 2,
+      "prompt_sha256": "226d3b3d4a8d49ea8f6f3d2ef63a372efdabddc0ee01cb19e29505ad1fba61aa"
+    },
+    {
+      "id": "Q3_R4_04",
+      "question_id": "Q3",
+      "role_id": "R4",
+      "repeat": 4,
+      "prompt_sha256": "8068f79aec167019376e9a6b3360cda3df3a396506dd443eb9f3c8f7c1f7146d"
+    },
+    {
+      "id": "Q1_R1_01",
+      "question_id": "Q1",
+      "role_id": "R1",
+      "repeat": 1,
+      "prompt_sha256": "2cb35b979d053b8bac809c5e5b64b9a026595cf93ac57da713de816e52a0a7cf"
+    },
+    {
+      "id": "Q3_R1_03",
+      "question_id": "Q3",
+      "role_id": "R1",
+      "repeat": 3,
+      "prompt_sha256": "d1881111ad74cf20ba91d02f058f141eb066413802bca5d730a0c59ed8786063"
+    },
+    {
+      "id": "Q1_R4_04",
+      "question_id": "Q1",
+      "role_id": "R4",
+      "repeat": 4,
+      "prompt_sha256": "6c759753516ad5e910833167cd136a8a2d510ff9e2c733fa4b9747325343bb61"
+    },
+    {
+      "id": "Q3_R3_01",
+      "question_id": "Q3",
+      "role_id": "R3",
+      "repeat": 1,
+      "prompt_sha256": "54ee1f8f0e3944b77158da2321b7b669190a7217b7c9c22398e871c131e9c341"
+    },
+    {
+      "id": "Q2_R3_05",
+      "question_id": "Q2",
+      "role_id": "R3",
+      "repeat": 5,
+      "prompt_sha256": "88e21bb6779336140f7eed5445f4e53dc0b25e801364804bffc209018f6cb299"
+    },
+    {
+      "id": "Q1_R3_04",
+      "question_id": "Q1",
+      "role_id": "R3",
+      "repeat": 4,
+      "prompt_sha256": "226d3b3d4a8d49ea8f6f3d2ef63a372efdabddc0ee01cb19e29505ad1fba61aa"
+    },
+    {
+      "id": "Q2_R1_02",
+      "question_id": "Q2",
+      "role_id": "R1",
+      "repeat": 2,
+      "prompt_sha256": "1ec2b0d840f9c83551b818fe52f8a0af565490e566702f719e22cbb5aec8800b"
+    },
+    {
+      "id": "Q1_R2_02",
+      "question_id": "Q1",
+      "role_id": "R2",
+      "repeat": 2,
+      "prompt_sha256": "b76e42605461ed3d87270d40f976f44199827fa9d06d447f495918b09d5cb938"
+    },
+    {
+      "id": "Q1_R3_03",
+      "question_id": "Q1",
+      "role_id": "R3",
+      "repeat": 3,
+      "prompt_sha256": "226d3b3d4a8d49ea8f6f3d2ef63a372efdabddc0ee01cb19e29505ad1fba61aa"
+    },
+    {
+      "id": "Q3_R1_05",
+      "question_id": "Q3",
+      "role_id": "R1",
+      "repeat": 5,
+      "prompt_sha256": "d1881111ad74cf20ba91d02f058f141eb066413802bca5d730a0c59ed8786063"
+    },
+    {
+      "id": "Q2_R3_03",
+      "question_id": "Q2",
+      "role_id": "R3",
+      "repeat": 3,
+      "prompt_sha256": "88e21bb6779336140f7eed5445f4e53dc0b25e801364804bffc209018f6cb299"
+    },
+    {
+      "id": "Q3_R0_05",
+      "question_id": "Q3",
+      "role_id": "R0",
+      "repeat": 5,
+      "prompt_sha256": "bfd9bc35cd1e994ab6bfd2a114e63188128292004c07d4bc5177536aee60a842"
+    },
+    {
+      "id": "Q3_R4_03",
+      "question_id": "Q3",
+      "role_id": "R4",
+      "repeat": 3,
+      "prompt_sha256": "8068f79aec167019376e9a6b3360cda3df3a396506dd443eb9f3c8f7c1f7146d"
+    },
+    {
+      "id": "Q1_R3_01",
+      "question_id": "Q1",
+      "role_id": "R3",
+      "repeat": 1,
+      "prompt_sha256": "226d3b3d4a8d49ea8f6f3d2ef63a372efdabddc0ee01cb19e29505ad1fba61aa"
+    },
+    {
+      "id": "Q2_R2_03",
+      "question_id": "Q2",
+      "role_id": "R2",
+      "repeat": 3,
+      "prompt_sha256": "72e86c149511fdd79e438317374ea40e3b3c293f8ce194492726889696dcf360"
+    },
+    {
+      "id": "Q3_R1_04",
+      "question_id": "Q3",
+      "role_id": "R1",
+      "repeat": 4,
+      "prompt_sha256": "d1881111ad74cf20ba91d02f058f141eb066413802bca5d730a0c59ed8786063"
+    },
+    {
+      "id": "Q3_R3_04",
+      "question_id": "Q3",
+      "role_id": "R3",
+      "repeat": 4,
+      "prompt_sha256": "54ee1f8f0e3944b77158da2321b7b669190a7217b7c9c22398e871c131e9c341"
+    },
+    {
+      "id": "Q2_R1_05",
+      "question_id": "Q2",
+      "role_id": "R1",
+      "repeat": 5,
+      "prompt_sha256": "1ec2b0d840f9c83551b818fe52f8a0af565490e566702f719e22cbb5aec8800b"
+    },
+    {
+      "id": "Q3_R2_01",
+      "question_id": "Q3",
+      "role_id": "R2",
+      "repeat": 1,
+      "prompt_sha256": "3be158c1f0f3a7277f9d072785e94485be5af8b5af65b1ee8da5c820cd6dc775"
+    },
+    {
+      "id": "Q2_R4_02",
+      "question_id": "Q2",
+      "role_id": "R4",
+      "repeat": 2,
+      "prompt_sha256": "79a10ce217bcebc4363902a8f24d293013e12bddca43ea7f023e076009f0e32d"
+    },
+    {
+      "id": "Q2_R1_04",
+      "question_id": "Q2",
+      "role_id": "R1",
+      "repeat": 4,
+      "prompt_sha256": "1ec2b0d840f9c83551b818fe52f8a0af565490e566702f719e22cbb5aec8800b"
+    },
+    {
+      "id": "Q3_R4_05",
+      "question_id": "Q3",
+      "role_id": "R4",
+      "repeat": 5,
+      "prompt_sha256": "8068f79aec167019376e9a6b3360cda3df3a396506dd443eb9f3c8f7c1f7146d"
+    },
+    {
+      "id": "Q3_R3_02",
+      "question_id": "Q3",
+      "role_id": "R3",
+      "repeat": 2,
+      "prompt_sha256": "54ee1f8f0e3944b77158da2321b7b669190a7217b7c9c22398e871c131e9c341"
+    },
+    {
+      "id": "Q2_R0_01",
+      "question_id": "Q2",
+      "role_id": "R0",
+      "repeat": 1,
+      "prompt_sha256": "698b4e373ab221e59692cdb58b354d69467f12477078adab1eacbaf7a5cdfbbc"
+    },
+    {
+      "id": "Q2_R3_01",
+      "question_id": "Q2",
+      "role_id": "R3",
+      "repeat": 1,
+      "prompt_sha256": "88e21bb6779336140f7eed5445f4e53dc0b25e801364804bffc209018f6cb299"
+    },
+    {
+      "id": "Q1_R2_05",
+      "question_id": "Q1",
+      "role_id": "R2",
+      "repeat": 5,
+      "prompt_sha256": "b76e42605461ed3d87270d40f976f44199827fa9d06d447f495918b09d5cb938"
+    },
+    {
+      "id": "Q2_R4_01",
+      "question_id": "Q2",
+      "role_id": "R4",
+      "repeat": 1,
+      "prompt_sha256": "79a10ce217bcebc4363902a8f24d293013e12bddca43ea7f023e076009f0e32d"
+    },
+    {
+      "id": "Q3_R0_03",
+      "question_id": "Q3",
+      "role_id": "R0",
+      "repeat": 3,
+      "prompt_sha256": "bfd9bc35cd1e994ab6bfd2a114e63188128292004c07d4bc5177536aee60a842"
+    },
+    {
+      "id": "Q3_R2_05",
+      "question_id": "Q3",
+      "role_id": "R2",
+      "repeat": 5,
+      "prompt_sha256": "3be158c1f0f3a7277f9d072785e94485be5af8b5af65b1ee8da5c820cd6dc775"
+    },
+    {
+      "id": "Q1_R2_03",
+      "question_id": "Q1",
+      "role_id": "R2",
+      "repeat": 3,
+      "prompt_sha256": "b76e42605461ed3d87270d40f976f44199827fa9d06d447f495918b09d5cb938"
+    },
+    {
+      "id": "Q1_R0_05",
+      "question_id": "Q1",
+      "role_id": "R0",
+      "repeat": 5,
+      "prompt_sha256": "fec5a19bf5f2cc2b22f56bc966eab75ec6e2d633158efaa2301a1f941224a3c4"
+    },
+    {
+      "id": "Q2_R1_03",
+      "question_id": "Q2",
+      "role_id": "R1",
+      "repeat": 3,
+      "prompt_sha256": "1ec2b0d840f9c83551b818fe52f8a0af565490e566702f719e22cbb5aec8800b"
+    },
+    {
+      "id": "Q2_R2_01",
+      "question_id": "Q2",
+      "role_id": "R2",
+      "repeat": 1,
+      "prompt_sha256": "72e86c149511fdd79e438317374ea40e3b3c293f8ce194492726889696dcf360"
+    },
+    {
+      "id": "Q1_R0_02",
+      "question_id": "Q1",
+      "role_id": "R0",
+      "repeat": 2,
+      "prompt_sha256": "fec5a19bf5f2cc2b22f56bc966eab75ec6e2d633158efaa2301a1f941224a3c4"
+    },
+    {
+      "id": "Q2_R2_05",
+      "question_id": "Q2",
+      "role_id": "R2",
+      "repeat": 5,
+      "prompt_sha256": "72e86c149511fdd79e438317374ea40e3b3c293f8ce194492726889696dcf360"
+    },
+    {
+      "id": "Q1_R0_04",
+      "question_id": "Q1",
+      "role_id": "R0",
+      "repeat": 4,
+      "prompt_sha256": "fec5a19bf5f2cc2b22f56bc966eab75ec6e2d633158efaa2301a1f941224a3c4"
+    },
+    {
+      "id": "Q2_R0_02",
+      "question_id": "Q2",
+      "role_id": "R0",
+      "repeat": 2,
+      "prompt_sha256": "698b4e373ab221e59692cdb58b354d69467f12477078adab1eacbaf7a5cdfbbc"
+    },
+    {
+      "id": "Q3_R2_03",
+      "question_id": "Q3",
+      "role_id": "R2",
+      "repeat": 3,
+      "prompt_sha256": "3be158c1f0f3a7277f9d072785e94485be5af8b5af65b1ee8da5c820cd6dc775"
+    },
+    {
+      "id": "Q1_R4_05",
+      "question_id": "Q1",
+      "role_id": "R4",
+      "repeat": 5,
+      "prompt_sha256": "6c759753516ad5e910833167cd136a8a2d510ff9e2c733fa4b9747325343bb61"
+    },
+    {
+      "id": "Q1_R2_04",
+      "question_id": "Q1",
+      "role_id": "R2",
+      "repeat": 4,
+      "prompt_sha256": "b76e42605461ed3d87270d40f976f44199827fa9d06d447f495918b09d5cb938"
+    },
+    {
+      "id": "Q2_R4_05",
+      "question_id": "Q2",
+      "role_id": "R4",
+      "repeat": 5,
+      "prompt_sha256": "79a10ce217bcebc4363902a8f24d293013e12bddca43ea7f023e076009f0e32d"
+    },
+    {
+      "id": "Q1_R1_03",
+      "question_id": "Q1",
+      "role_id": "R1",
+      "repeat": 3,
+      "prompt_sha256": "2cb35b979d053b8bac809c5e5b64b9a026595cf93ac57da713de816e52a0a7cf"
+    },
+    {
+      "id": "Q1_R0_03",
+      "question_id": "Q1",
+      "role_id": "R0",
+      "repeat": 3,
+      "prompt_sha256": "fec5a19bf5f2cc2b22f56bc966eab75ec6e2d633158efaa2301a1f941224a3c4"
+    },
+    {
+      "id": "Q1_R1_02",
+      "question_id": "Q1",
+      "role_id": "R1",
+      "repeat": 2,
+      "prompt_sha256": "2cb35b979d053b8bac809c5e5b64b9a026595cf93ac57da713de816e52a0a7cf"
+    },
+    {
+      "id": "Q3_R0_02",
+      "question_id": "Q3",
+      "role_id": "R0",
+      "repeat": 2,
+      "prompt_sha256": "bfd9bc35cd1e994ab6bfd2a114e63188128292004c07d4bc5177536aee60a842"
+    },
+    {
+      "id": "Q3_R4_01",
+      "question_id": "Q3",
+      "role_id": "R4",
+      "repeat": 1,
+      "prompt_sha256": "8068f79aec167019376e9a6b3360cda3df3a396506dd443eb9f3c8f7c1f7146d"
+    },
+    {
+      "id": "Q1_R1_04",
+      "question_id": "Q1",
+      "role_id": "R1",
+      "repeat": 4,
+      "prompt_sha256": "2cb35b979d053b8bac809c5e5b64b9a026595cf93ac57da713de816e52a0a7cf"
+    },
+    {
+      "id": "Q2_R0_05",
+      "question_id": "Q2",
+      "role_id": "R0",
+      "repeat": 5,
+      "prompt_sha256": "698b4e373ab221e59692cdb58b354d69467f12477078adab1eacbaf7a5cdfbbc"
+    },
+    {
+      "id": "Q2_R4_04",
+      "question_id": "Q2",
+      "role_id": "R4",
+      "repeat": 4,
+      "prompt_sha256": "79a10ce217bcebc4363902a8f24d293013e12bddca43ea7f023e076009f0e32d"
+    },
+    {
+      "id": "Q2_R4_03",
+      "question_id": "Q2",
+      "role_id": "R4",
+      "repeat": 3,
+      "prompt_sha256": "79a10ce217bcebc4363902a8f24d293013e12bddca43ea7f023e076009f0e32d"
+    },
+    {
+      "id": "Q1_R0_01",
+      "question_id": "Q1",
+      "role_id": "R0",
+      "repeat": 1,
+      "prompt_sha256": "fec5a19bf5f2cc2b22f56bc966eab75ec6e2d633158efaa2301a1f941224a3c4"
+    },
+    {
+      "id": "Q3_R3_03",
+      "question_id": "Q3",
+      "role_id": "R3",
+      "repeat": 3,
+      "prompt_sha256": "54ee1f8f0e3944b77158da2321b7b669190a7217b7c9c22398e871c131e9c341"
+    },
+    {
+      "id": "Q1_R4_03",
+      "question_id": "Q1",
+      "role_id": "R4",
+      "repeat": 3,
+      "prompt_sha256": "6c759753516ad5e910833167cd136a8a2d510ff9e2c733fa4b9747325343bb61"
+    },
+    {
+      "id": "Q3_R2_02",
+      "question_id": "Q3",
+      "role_id": "R2",
+      "repeat": 2,
+      "prompt_sha256": "3be158c1f0f3a7277f9d072785e94485be5af8b5af65b1ee8da5c820cd6dc775"
+    },
+    {
+      "id": "Q1_R2_01",
+      "question_id": "Q1",
+      "role_id": "R2",
+      "repeat": 1,
+      "prompt_sha256": "b76e42605461ed3d87270d40f976f44199827fa9d06d447f495918b09d5cb938"
+    },
+    {
+      "id": "Q3_R4_02",
+      "question_id": "Q3",
+      "role_id": "R4",
+      "repeat": 2,
+      "prompt_sha256": "8068f79aec167019376e9a6b3360cda3df3a396506dd443eb9f3c8f7c1f7146d"
+    }
+  ]
+}
